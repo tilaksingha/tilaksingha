@@ -55,15 +55,6 @@ Agent-driven reverse-engineering tooling — from app behaviour down to native b
 
 ---
 
-## 🐍 THE SNAKE EATS MY COMMITS
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tilaksingha/tilaksingha/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/tilaksingha/tilaksingha/output/github-contribution-grid-snake.svg" alt="Tilak Singha's contribution graph being eaten by a snake" />
-  </picture>
-</div>
-
 ## 📈 RECEIPTS
 
 <div align="center">
