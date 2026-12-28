@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=EF2B2B&section=header&text=Tilak%20Singha&fontSize=58&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Founder%2C%20EllenCloud%20%C2%B7%20Building%20EllenAuth&descAlignY=62&descSize=17" alt="Tilak Singha — Full-Stack Developer, Founder of EllenCloud, creator of EllenAuth" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=EF2B2B&section=header&text=Tilak%20Singha&fontSize=56&fontAlignY=35&fontColor=FFFFFF&desc=Full-Stack%20Developer%20%C2%B7%20Founder%2C%20EllenCloud%20%C2%B7%20Building%20EllenAuth&descAlignY=58&descSize=16&descColor=FFFFFF" alt="Tilak Singha — Full-Stack Developer, Founder of EllenCloud, creator of EllenAuth" />
 
-<a href="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&pause=1400&color=FF5A5A&center=true&vCenter=true&width=760&lines=Production+auth+%26+licensing+platforms+%E2%80%94+live+at+auth.ellencloud.app;Next.js+%C2%B7+TypeScript+%C2%B7+MongoDB+%C2%B7+Vercel+%E2%80%94+serverless+SaaS+backends;SDKs+for+C%23+%C2%B7+C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+Java+%C2%B7+Go+%C2%B7+Rust;Discord+bots+%26+desktop+app+tooling+for+creators">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&pause=1400&color=FF5A5A&center=true&vCenter=true&width=760&lines=Production+auth+%26+licensing+platforms+%E2%80%94+live+at+auth.ellencloud.app;Next.js+%C2%B7+TypeScript+%C2%B7+MongoDB+%C2%B7+Vercel+%E2%80%94+serverless+SaaS+backends;SDKs+for+C%23+%C2%B7+C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+Java+%C2%B7+Go+%C2%B7+Rust;Discord+bots+%26+desktop+app+tooling+for+creators" alt="Building production auth and licensing platforms, Next.js SaaS backends, multi-language SDKs, and Discord bots" />
-</a>
+<p><b>Production auth &amp; licensing platforms · Next.js · TypeScript · MongoDB · Vercel · SDKs for C# · C++ · Python · JavaScript · Java · Go · Rust</b></p>
 
 <p>
   <a href="https://auth.ellencloud.app"><img src="https://img.shields.io/website?url=https%3A%2F%2Fauth.ellencloud.app&label=EllenAuth%20Production&up_message=online&down_message=offline&up_color=EF2B2B&down_color=555555" alt="EllenAuth production status" /></a>
