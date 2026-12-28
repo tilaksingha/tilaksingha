@@ -72,8 +72,7 @@ I specialize in turning an idea into a **shipped, hosted, documented product**: 
 ## GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tilaksingha&show_icons=true&hide_border=true&include_all_commits=true&count_private=false&title_color=FF5A5A&icon_color=FF5A5A&text_color=C9D1D9&bg_color=0D1117" alt="Tilak Singha's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tilaksingha&layout=compact&hide_border=true&title_color=FF5A5A&text_color=C9D1D9&bg_color=0D1117" alt="Most used languages" />
+  <img src="https://streak-stats.demolab.com?user=tilaksingha&theme=dark&hide_border=true" alt="Tilak Singha's GitHub contribution streak" />
 </div>
 
 <p align="center"><i>GitHub Pro member since 2022 · 70+ public repositories · building in public, shipping in production.</i></p>
